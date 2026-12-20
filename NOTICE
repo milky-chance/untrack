@@ -1,0 +1,10 @@
+Untrack web application
+
+The built-in rules in public/rules.js are adapted from the Untracker
+project by Hai Zhang (https://github.com/zhanghai/Untracker).
+Copyright 2023 Google LLC. Licensed under the Apache License, Version 2.0.
+The web version ports and modifies these rules, adds site-specific rules,
+and integrates them with the browser app and link resolution service.
+
+This is an independent project, not an official Google or Untracker release.
+See LICENSE for the terms of the Apache License, Version 2.0.

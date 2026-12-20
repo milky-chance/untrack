@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "untrack-web",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-01",
+  "observability": { "enabled": false },
+  "preview_urls": false,
+  "ratelimits": [
+    { "name": "EXPAND_LIMIT", "namespace_id": "1", "simple": { "limit": 60, "period": 60 } }
+  ],
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/", "/guides/*"]
+  }
+}
